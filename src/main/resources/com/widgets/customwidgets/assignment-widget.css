@@ -1,0 +1,31 @@
+.root {
+    -fx-font-family: "Poppins";
+    -fx-background-radius: 20;
+}
+
+.frosty-pane {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-background-insets: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 20, 0.3, 0, 0);
+}
+
+#mainWindow {
+    -fx-background-color: white;
+}
+
+#assignmentNameContainer {
+    -fx-padding: 40, 0, 0, 0;
+}
+
+.label {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #237A57;
+}
+#timeLeft {
+    -fx-text-fill: #237A57;
+    -fx-padding: 10;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}

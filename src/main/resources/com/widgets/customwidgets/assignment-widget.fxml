@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+
+<HBox fx:id="mainWindow" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.widgets.customwidgets.AssignmentWidget">
+   <children>
+      <BorderPane fx:id="leftPane" prefHeight="400" prefWidth="345.0" styleClass="frosty-pane">
+      
+          <!-- Progress bar + time label relative to bottom -->
+          <bottom>
+              <VBox alignment="CENTER" spacing="15" style="-fx-padding: 0 0 40 0;">
+               <Rectangle fx:id="customProgressBar" arcHeight="5.0" arcWidth="5.0" height="14.0"  width="265.0" />
+                  <Label fx:id="timeLeft" text="Time left" />
+              </VBox>
+          </bottom>
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+         <top>
+            <VBox fx:id="assignmentNameContainer" prefHeight="100.0" prefWidth="338.0" style="-fx-alignment: center;" BorderPane.alignment="CENTER">
+               <children>
+                  <Label fx:id="assignmentName" text="Label" />
+                  <Label text="Assignment" />
+               </children>
+            </VBox>
+         </top>
+      
+      </BorderPane>
+      <VBox fx:id="rightVBox" prefHeight="400.0" prefWidth="250.0" />
+   </children>
+</HBox>
